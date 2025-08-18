@@ -1,0 +1,9 @@
+test.ipynb
+test.py
+.vscode/
+*.hpp
+**/__pycache__
+data/
+GEMINI.md
+*.so
+**/build

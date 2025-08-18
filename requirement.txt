@@ -1,0 +1,9 @@
+--index-url https://download.pytorch.org/whl/cu118
+torch
+open3d
+numpy
+scipy
+matplotlib
+pybind11
+rospy
+rospkg
